@@ -1,0 +1,192 @@
+.app {
+  display: flex;
+  padding: 16px;  
+  gap: 10px;
+}
+
+aside {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+aside > a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid rgb(208, 219, 216);
+}
+
+h1 {
+  color: #16a37a;
+  font-size: x-large;
+}
+
+nav {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li {
+  line-height: 30px;
+}
+
+li a {
+  display: flex;
+  background-color: rgb(241, 245, 244);
+  border-color: rgb(208, 219, 216);
+  border-radius: 20px;
+  border-style: solid;
+  border-width: 1px;
+  padding: 16px;
+  width: 100%;
+  color: rgb(166, 174, 172);
+  font-weight: 300;
+  font-size: medium;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+li a:hover,
+li a:focus-visible {
+  color: #172033;
+  border-color: #172033;
+  background-color: rgb(219, 239, 234);
+}
+
+.active {
+  color: #172033;
+  border-color: #ffffff;
+  background-color: rgb(219, 239, 234);
+}
+
+main {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+h2 {
+  font-size: large;
+  padding: 16px;
+  border-bottom: 1px solid rgb(208, 219, 216);
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background-color: #ffffff;
+  border-radius: 20px;
+  gap: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+h4 {
+  color: rgb(166, 174, 172);
+  font-weight: 300;
+  font-size: medium;
+  margin-bottom: 10px;
+}
+
+svg {
+  float: right;
+  height: 40px;
+  width: 40px;
+  border-color: rgb(208, 219, 216);
+  border-radius: 5px;
+  border-style: solid;
+  border-width: 1px;
+  background-color: #ffffff;
+}
+
+.total-income,
+.total-expense,
+.total-net,
+.total-transactions {
+  height: 120px;
+  background-color: rgb(241, 245, 244);
+  border-color: rgb(208, 219, 216);
+  border-radius: 20px;
+  border-style: solid;
+  border-width: 1px;
+  padding: 20px;
+}
+
+.total-income-amount,
+.total-expense-amount,
+.total-net-amount,
+.total-transactions-amount {
+  color: #16a37a;
+  font-weight: 500;
+  font-size: x-large;
+}
+
+.total-expense-amount {
+  color: #d62323;
+}
+
+.total-transactions-all-time {
+  color: rgb(166, 174, 172);
+  font-weight: 200;
+  font-size: small;
+}
+
+.dashboard-graph-content {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0,2fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.full-reports-link {
+  color: rgb(166, 174, 172);
+  font-weight: 200;
+  font-size: small;
+}
+
+.full-reports-link:hover {
+  color: #172033;
+}
+
+.trend-this-month,
+.spend-by-category {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+}
+
+.recent-transactions-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid rgb(208, 219, 216);
+}
+
+.recent-transactions-title a{
+  color: #16a37a;
+}
+
+.transaction {
+  display: grid;
+  grid-template-columns: minmax(0, 0.2fr) minmax(0, 3.8fr) minmax(0, 1fr);
+  gap: 16px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+.transaction-details {
+  text-align: end;
+  line-height: 20px;
+}
